@@ -1,0 +1,194 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.40,0:00:04.24,Default,,0,0,0,,AKU: Long ago, in a distant land,
+Dialogue: 0,0:00:04.48,0:00:08.80,Default,,0,0,0,,I, Aku, the shape-shifting\Nmaster of darkness,
+Dialogue: 0,0:00:09.08,0:00:12.40,Default,,0,0,0,,unleashed an unspeakable evil.
+Dialogue: 0,0:00:12.60,0:00:16.92,Default,,0,0,0,,But a foolish samurai warrior\Nwielding a magic sword
+Dialogue: 0,0:00:17.92,0:00:20.72,Default,,0,0,0,,stepped forth to oppose me.
+Dialogue: 0,0:00:21.44,0:00:23.24,Default,,0,0,0,,(SWORDS CLANGING)
+Dialogue: 0,0:00:23.48,0:00:25.52,Default,,0,0,0,,Before the final blow was struck,
+Dialogue: 0,0:00:25.60,0:00:29.92,Default,,0,0,0,,I tore open a portal in time\Nand flung him into the future,
+Dialogue: 0,0:00:30.25,0:00:32.57,Default,,0,0,0,,where my evil is law.
+Dialogue: 0,0:00:32.96,0:00:36.64,Default,,0,0,0,,Now the fool seeks to return to the past
+Dialogue: 0,0:00:36.97,0:00:41.25,Default,,0,0,0,,and undo the future that is Aku.
+Dialogue: 0,0:00:42.24,0:00:43.36,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:00:43.44,0:00:44.40,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:00:44.48,0:00:45.72,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:00:45.92,0:00:46.88,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:00:46.96,0:00:47.96,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:00:48.04,0:00:49.04,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:00:49.12,0:00:50.24,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:00:50.32,0:00:51.60,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:00:51.68,0:00:52.68,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:00:52.76,0:00:53.72,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:00:53.80,0:00:55.04,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:00:55.28,0:00:56.24,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:00:56.32,0:00:57.28,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:00:57.36,0:00:58.32,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:00:58.40,0:00:59.48,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:00:59.56,0:01:00.80,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:01:00.88,0:01:01.84,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:01:01.93,0:01:03.61,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:01:04.40,0:01:05.44,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:01:05.52,0:01:06.48,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:01:06.80,0:01:07.96,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:01:08.04,0:01:09.32,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:01:09.40,0:01:10.64,Default,,0,0,0,,{\i1}J' Watch out J'{\i0}
+Dialogue: 0,0:01:15.32,0:01:17.76,Default,,0,0,0,,(BIRDS CHIRPING)
+Dialogue: 0,0:02:06.28,0:02:08.60,Default,,0,0,0,,(RUMBLING)
+Dialogue: 0,0:02:15.24,0:02:16.44,Default,,0,0,0,,(CRASH)
+Dialogue: 0,0:02:22.24,0:02:24.08,Default,,0,0,0,,(FOOTSTEPS STOMPING)
+Dialogue: 0,0:02:37.88,0:02:39.56,Default,,0,0,0,,(STOMPING)
+Dialogue: 0,0:03:22.52,0:03:24.00,Default,,0,0,0,,(BLADES WHIRRING)
+Dialogue: 0,0:03:46.44,0:03:48.36,Default,,0,0,0,,(SUSPENSEFUL MUSIC PLAYING)
+Dialogue: 0,0:04:02.08,0:04:04.88,Default,,0,0,0,,(MECHANICAL WHIRRING)
+Dialogue: 0,0:04:09.96,0:04:12.08,Default,,0,0,0,,Charge!
+Dialogue: 0,0:04:12.24,0:04:14.64,Default,,0,0,0,,(HORN BLOWING)
+Dialogue: 0,0:04:30.84,0:04:32.76,Default,,0,0,0,,(RUMBLING)
+Dialogue: 0,0:04:40.04,0:04:41.40,Default,,0,0,0,,(BOWSTRINGS TWANGING)
+Dialogue: 0,0:04:41.48,0:04:43.04,Default,,0,0,0,,(ARROWS WHOOSHING)
+Dialogue: 0,0:04:46.28,0:04:47.44,Default,,0,0,0,,(METAL CLANGING)
+Dialogue: 0,0:04:47.68,0:04:49.00,Default,,0,0,0,,(ELECTRICITY CRACKLING)
+Dialogue: 0,0:05:09.36,0:05:10.32,Default,,0,0,0,,(AIR HISSING)
+Dialogue: 0,0:05:51.08,0:05:53.00,Default,,0,0,0,,(SOMBER MUSIC PLAYING)
+Dialogue: 0,0:06:21.72,0:06:23.64,Default,,0,0,0,,(UPBEAT MUSIC PLAYING)
+Dialogue: 0,0:06:34.56,0:06:35.52,Default,,0,0,0,,(BOWSTRING TWANG)
+Dialogue: 0,0:06:43.64,0:06:47.08,Default,,0,0,0,,MAN: I alone was the only survivor.
+Dialogue: 0,0:06:49.24,0:06:52.76,Default,,0,0,0,,My entire robot army,\Ncompletely annihilated!
+Dialogue: 0,0:06:53.76,0:06:58.08,Default,,0,0,0,,In my dreams,\NI still see arrows falling like rain.
+Dialogue: 0,0:07:00.40,0:07:02.12,Default,,0,0,0,,What does the tower hold
+Dialogue: 0,0:07:02.20,0:07:04.64,Default,,0,0,0,,that would make you sacrifice\Na whole army?
+Dialogue: 0,0:07:05.20,0:07:09.24,Default,,0,0,0,,Treasure? Gold? Rubies?
+Dialogue: 0,0:07:09.32,0:07:10.68,Default,,0,0,0,,Bah!
+Dialogue: 0,0:07:10.76,0:07:14.68,Default,,0,0,0,,Nothing as materialistic as treasure.
+Dialogue: 0,0:07:15.28,0:07:19.00,Default,,0,0,0,,At the top of the tower\Nis a mystical well,
+Dialogue: 0,0:07:19.40,0:07:22.60,Default,,0,0,0,,the well of King Ozric.
+Dialogue: 0,0:07:23.60,0:07:27.92,Default,,0,0,0,,Those who reach the infamous well\Nare granted one wish,
+Dialogue: 0,0:07:30.40,0:07:32.84,Default,,0,0,0,,your greatest desire.
+Dialogue: 0,0:07:33.28,0:07:35.20,Default,,0,0,0,,Get out of the great khan's chair.
+Dialogue: 0,0:07:35.28,0:07:37.20,Default,,0,0,0,,What are you, telling stories again?
+Dialogue: 0,0:07:37.40,0:07:41.08,Default,,0,0,0,,Get swabbing the deck,\Nor I'll toss you overboard, you has-been.
+Dialogue: 0,0:07:41.64,0:07:43.08,Default,,0,0,0,,(WHEELS SQUEAKING)
+Dialogue: 0,0:07:52.52,0:07:53.52,Default,,0,0,0,,JACK: Excuse me.
+Dialogue: 0,0:07:53.88,0:07:56.32,Default,,0,0,0,,Is this place you speak of real?
+Dialogue: 0,0:07:56.40,0:07:57.60,Default,,0,0,0,,Of course.
+Dialogue: 0,0:07:57.72,0:08:00.88,Default,,0,0,0,,As a matter of fact, we're passing it now.
+Dialogue: 0,0:08:00.96,0:08:02.04,Default,,0,0,0,,There!
+Dialogue: 0,0:08:03.20,0:08:04.44,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:08:05.32,0:08:08.80,Default,,0,0,0,,In the center of that mist-shrouded isle
+Dialogue: 0,0:08:09.40,0:08:13.52,Default,,0,0,0,,lies the treasure of King Ozric.
+Dialogue: 0,0:08:15.20,0:08:16.32,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:08:17.12,0:08:18.24,Default,,0,0,0,,Uh-huh.
+Dialogue: 0,0:08:18.80,0:08:20.00,Default,,0,0,0,,Oh, w-w-wait!
+Dialogue: 0,0:08:20.08,0:08:22.64,Default,,0,0,0,,I beg you, reconsider.
+Dialogue: 0,0:08:23.32,0:08:27.64,Default,,0,0,0,,There are only three archers,\Nyet they decimated my whole army.
+Dialogue: 0,0:08:28.12,0:08:30.84,Default,,0,0,0,,You are just one man.
+Dialogue: 0,0:08:31.12,0:08:32.48,Default,,0,0,0,,Do the math.
+Dialogue: 0,0:08:32.96,0:08:34.40,Default,,0,0,0,,Why attempt it?
+Dialogue: 0,0:08:36.64,0:08:38.00,Default,,0,0,0,,That well could get me home.
+Dialogue: 0,0:08:38.16,0:08:40.60,Default,,0,0,0,,There are other ways to get home.
+Dialogue: 0,0:08:41.88,0:08:42.88,Default,,0,0,0,,Not for me.
+Dialogue: 0,0:08:45.12,0:08:47.24,Default,,0,0,0,,(ENGINE SPUTTERING)
+Dialogue: 0,0:09:03.92,0:09:04.88,Default,,0,0,0,,(ENGINE STOPS)
+Dialogue: 0,0:09:12.08,0:09:14.00,Default,,0,0,0,,(EERIE MUSIC PLAYING)
+Dialogue: 0,0:09:27.60,0:09:28.92,Default,,0,0,0,,(BIRD CAWING)
+Dialogue: 0,0:10:12.48,0:10:14.40,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:10:58.12,0:10:59.08,Default,,0,0,0,,(BOWSTRING TWANGS)
+Dialogue: 0,0:11:03.80,0:11:05.24,Default,,0,0,0,,(WHOOSHING)
+Dialogue: 0,0:11:15.28,0:11:16.32,Default,,0,0,0,,(WHOOSHING)
+Dialogue: 0,0:11:29.36,0:11:30.52,Default,,0,0,0,,(BOW CREAKS)
+Dialogue: 0,0:11:31.40,0:11:32.92,Default,,0,0,0,,(FLUTTERING)
+Dialogue: 0,0:11:53.77,0:11:55.69,Default,,0,0,0,,(UPBEAT MUSIC PLAYING)
+Dialogue: 0,0:12:50.80,0:12:52.48,Default,,0,0,0,,(PANTING)
+Dialogue: 0,0:13:10.68,0:13:12.04,Default,,0,0,0,,(ARROWS WHOOSHING)
+Dialogue: 0,0:13:15.60,0:13:17.16,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:14:01.52,0:14:04.08,Default,,0,0,0,,(couemwe)
+Dialogue: 0,0:14:07.80,0:14:10.08,Default,,0,0,0,,It's no use. No one can fight like this.
+Dialogue: 0,0:14:11.88,0:14:16.20,Default,,0,0,0,,A great warrior must be in tune\Nwith all of his senses.
+Dialogue: 0,0:14:18.24,0:14:22.56,Default,,0,0,0,,Only then will you be able\Nto extend your awareness
+Dialogue: 0,0:14:23.28,0:14:27.32,Default,,0,0,0,,so that you may fight on any level.
+Dialogue: 0,0:14:28.00,0:14:29.76,Default,,0,0,0,,Try again.
+Dialogue: 0,0:14:29.84,0:14:30.88,Default,,0,0,0,,{\i1}Yes, sifu.{\i0}
+Dialogue: 0,0:14:32.56,0:14:34.40,Default,,0,0,0,,I must fight on their level.
+Dialogue: 0,0:14:34.48,0:14:36.12,Default,,0,0,0,,(GRIPPING MUSIC PLAYS)
+Dialogue: 0,0:14:37.12,0:14:38.68,Default,,0,0,0,,(BIRDS CHIRPING)
+Dialogue: 0,0:14:39.20,0:14:41.48,Default,,0,0,0,,(FOOTSTEPS CRUNCHING)
+Dialogue: 0,0:15:05.48,0:15:07.20,Default,,0,0,0,,(SOUNDS ENHANCED)
+Dialogue: 0,0:15:42.76,0:15:44.32,Default,,0,0,0,,(WIND BLOWING)
+Dialogue: 0,0:16:33.92,0:16:35.12,Default,,0,0,0,,(SHATTERING)
+Dialogue: 0,0:16:53.76,0:16:54.92,Default,,0,0,0,,(WATER DRIPPING)
+Dialogue: 0,0:16:55.00,0:16:57.56,Default,,0,0,0,,(FOOTSTEPS CRUNCHING)
+Dialogue: 0,0:16:57.64,0:16:59.00,Default,,0,0,0,,(WINGS FLUTTERING)
+Dialogue: 0,0:17:04.92,0:17:06.12,Default,,0,0,0,,I am ready.
+Dialogue: 0,0:17:06.56,0:17:08.48,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:17:33.20,0:17:35.08,Default,,0,0,0,,(BOWS CREAKING)
+Dialogue: 0,0:17:37.48,0:17:39.72,Default,,0,0,0,,(ARROWS WHOOSHING)
+Dialogue: 0,0:17:43.28,0:17:45.20,Default,,0,0,0,,(UPBEAT MUSIC PLAYING)
+Dialogue: 0,0:18:35.32,0:18:37.24,Default,,0,0,0,,(RUSTLING)
+Dialogue: 0,0:19:02.84,0:19:04.60,Default,,0,0,0,,(ELECTRICITY CRACKLING)
+Dialogue: 0,0:19:33.40,0:19:35.28,Default,,0,0,0,,(MAN GROANS)
+Dialogue: 0,0:19:36.36,0:19:37.36,Default,,0,0,0,,Where...
+Dialogue: 0,0:19:37.84,0:19:38.88,Default,,0,0,0,,W-what...
+Dialogue: 0,0:19:41.36,0:19:42.48,Default,,0,0,0,,I can see.
+Dialogue: 0,0:19:42.68,0:19:43.88,Default,,0,0,0,,We're restored.
+Dialogue: 0,0:19:44.12,0:19:45.40,Default,,0,0,0,,How is it possible?
+Dialogue: 0,0:19:45.48,0:19:47.20,Default,,0,0,0,,(DRAMATIC MUSIC PLAYS)
+Dialogue: 0,0:19:51.52,0:19:53.32,Default,,0,0,0,,You have broken our curse.
+Dialogue: 0,0:19:53.40,0:19:54.60,Default,,0,0,0,,We thank you.
+Dialogue: 0,0:19:58.12,0:20:00.04,Default,,0,0,0,,I have come to make a wish at this well.
+Dialogue: 0,0:20:00.49,0:20:02.69,Default,,0,0,0,,The well is yours.
+Dialogue: 0,0:20:06.20,0:20:08.12,Default,,0,0,0,,(DRAMATIC MUSIC PLAYS)
+Dialogue: 0,0:20:16.36,0:20:20.68,Default,,0,0,0,,VOICE: Proclaim your wish, great warrior,
+Dialogue: 0,0:20:21.92,0:20:26.24,Default,,0,0,0,,and it will be fulfilled\Nbeyond your wildest dream.
+Dialogue: 0,0:20:31.00,0:20:33.52,Default,,0,0,0,,My quest has finally come to an end.
+Dialogue: 0,0:20:34.20,0:20:35.36,Default,,0,0,0,,(SIGHS)
+Dialogue: 0,0:20:35.92,0:20:38.36,Default,,0,0,0,,Oh, mystic well, I humbly wish--
+Dialogue: 0,0:20:38.44,0:20:39.40,Default,,0,0,0,,MAN: Wait.
+Dialogue: 0,0:20:39.48,0:20:42.92,Default,,0,0,0,,We must warn you,\Nany wish granted comes with a price.
+Dialogue: 0,0:20:43.96,0:20:45.28,Default,,0,0,0,,It was forever ago,
+Dialogue: 0,0:20:45.36,0:20:48.00,Default,,0,0,0,,we fought long and hard\Nto reach this well.
+Dialogue: 0,0:20:48.08,0:20:51.20,Default,,0,0,0,,When we arrived, we stood before the well\Nand made our wish:
+Dialogue: 0,0:20:51.64,0:20:53.48,Default,,0,0,0,,To be the greatest of warriors.
+Dialogue: 0,0:20:53.68,0:20:56.88,Default,,0,0,0,,The spirit of the well\Ndid indeed make us great warriors,
+Dialogue: 0,0:20:57.16,0:21:00.84,Default,,0,0,0,,but in so doing,\Nrobbed us of our sight and our minds,
+Dialogue: 0,0:21:00.92,0:21:03.28,Default,,0,0,0,,enslaving us as its personal guard.
+Dialogue: 0,0:21:04.00,0:21:06.64,Default,,0,0,0,,We have lived cursed lives until now.
+Dialogue: 0,0:21:07.92,0:21:09.84,Default,,0,0,0,,(UPBEAT MUSIC PLAYING)
+Dialogue: 0,0:21:23.48,0:21:27.80,Default,,0,0,0,,Evil spirit of the well,\Nyou will not claim another innocent.
+Dialogue: 0,0:21:28.68,0:21:31.96,Default,,0,0,0,,I wish thee destroyed.
+Dialogue: 0,0:21:59.00,0:22:01.04,Default,,0,0,0,,MAN 1: The greatest of warriors.
+Dialogue: 0,0:22:01.45,0:22:03.29,Default,,0,0,0,,MAN 2: A noble spirit.
+Dialogue: 0,0:22:03.68,0:22:05.68,Default,,0,0,0,,MAN 3: Such sacrifice.
+Dialogue: 0,0:22:07.52,0:22:08.48,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:22:08.56,0:22:09.52,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:22:09.60,0:22:10.60,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:22:10.68,0:22:11.64,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:22:11.72,0:22:13.40,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, JackJ'{\i0}
+Dialogue: 0,0:22:17.04,0:22:18.08,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:22:18.16,0:22:19.12,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:22:19.20,0:22:20.44,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:22:20.68,0:22:21.64,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:22:21.72,0:22:22.68,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:22:22.76,0:22:23.72,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:22:23.80,0:22:24.92,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:22:25.00,0:22:26.28,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:22:26.36,0:22:27.40,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:22:27.48,0:22:28.44,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:22:28.52,0:22:29.76,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:22:30.08,0:22:31.04,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:22:33.92,0:22:36.04,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:22:39.28,0:22:40.24,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:22:40.32,0:22:41.40,Default,,0,0,0,,{\i1}J' Gotta be back{\i0}
+Dialogue: 0,0:22:42.32,0:22:43.56,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:22:43.64,0:22:44.88,Default,,0,0,0,,{\i1}J' Watch out J'{\i0}
